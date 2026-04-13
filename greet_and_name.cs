@@ -81,7 +81,7 @@ namespace POE_CHATBOT
                 Console.ForegroundColor = ConsoleColor.Blue ;
                 Console.Write("CHATBOT :");
                 Console.ForegroundColor = ConsoleColor.Yellow;
-                Console.WriteLine("Good to know!! \n         i can help you with passwords, phishing, and safe browsing.  \n           How can i assist you with ?");
+                Console.WriteLine("Good to know!! \n         i can help  you with passwords, phishing, and safe browsing.  \n           How can i assist you with ?");
                 Console.ResetColor();
                 //return true as they said
                 return true;
