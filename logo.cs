@@ -53,7 +53,7 @@ namespace POE_CHATBOT
                     // Map grayscale to ASCII
                     int index = (gray * (asciiChars.Length - 1)) / 255;
 
-                    Console.Write(asciiChars[index]);
+                    Console.Write(asciiChars[index] );
                 }
                 Console.WriteLine();
             }
