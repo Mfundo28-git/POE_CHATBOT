@@ -20,7 +20,7 @@ namespace POE_CHATBOT
                 // responses
                ;
                 answer.Add("purpose: My purpose is to help you with cybersecurity questions.");
-                answer.Add("ask: You can ask me about passwords, phishing, and safe browsing.");
+                answer.Add("ask: You can ask me about passwords, phishing, and safe browsing .");
 
                 // Cybersecurity responses
                 answer.Add("password: Use at least 8 characters, mix letters, numbers, and symbols.");
